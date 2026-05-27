@@ -1,0 +1,55 @@
+
+/* ESERCIZIO 1 */
+.jumbotron div h1 {
+    color: blueviolet;
+}
+
+
+
+/* ESERCIZIO 2 */
+.nav > span {
+    color: violet;
+}
+
+/* ESERCIZIO 3 */
+.jumbotron div p a{
+    color: orange;
+}
+/* ESERCIZIO 4 */
+.container h3 + div {
+    color: bisque;
+}
+/* ESERCIZIO 5 */
+.blog-post hr {
+    background-color: red;
+}
+/* ESERCIZIO 6 */
+.nav :nth-child(even) {
+    color: yellow;
+}
+/* ESERCIZIO 7 */
+.p-4:nth-of-type(2) li {
+   background-color: green;
+   
+}
+/* ESERCIZIO 8 */
+.blog-post:nth-of-type(2) p:nth-of-type(1) a {
+    color: pink;
+}
+
+/* ESERCIZIO 9 */
+.blog-post:nth-of-type(3) ul li:nth-of-type(2) {
+    color: darkgoldenrod;
+}
+
+body footer + a {
+ color: darkolivegreen;
+}
+
+.blog-pagination a.disabled {
+    background-color: purple;
+}
+
+footer a:nth-of-type(2) {
+    background-color: lightgreen;
+}
